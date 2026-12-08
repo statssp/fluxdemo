@@ -3,7 +3,7 @@ apiVersion: source.toolkit.fluxcd.io/v1
 kind: HelmRepository
 metadata:
   name: demo6-source-helm
-  namespace: demo6-ns
+  namespace: flux-system
 spec:
   interval: 1m0s
   type: oci
