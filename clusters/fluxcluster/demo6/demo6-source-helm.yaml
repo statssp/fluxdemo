@@ -1,0 +1,10 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: HelmRepository
+metadata:
+  name: demo6-source-helm
+  namespace: demo6-ns
+spec:
+  interval: 1m0s
+  type: oci
+  url: oci://registry-1.docker.io/bitnamicharts
