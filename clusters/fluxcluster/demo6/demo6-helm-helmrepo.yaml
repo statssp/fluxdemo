@@ -17,6 +17,9 @@ spec:
   storageNamespace: demo6-ns
   targetNamespace: demo6-ns
   values:
+    global:
+      security:
+        allowInsecureImages: true
     image:
       registry: docker.io
       repository: bitnamilegacy/nginx
