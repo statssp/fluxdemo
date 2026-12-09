@@ -17,17 +17,15 @@ spec:
   storageNamespace: demo6-ns
   targetNamespace: demo6-ns
   values:
-    spec:
-      values:
-        image:
-          registry: docker.io
-          repository: bitnamilegacy/nginx
-          tag: 1.29.0-debian-12-r6
-        service:
-          nodePorts:
-            http: 31100
-            https: 31101
-          ports:
-            http: 80
-            https: 443
-          type: NodePort
+    image:
+      registry: docker.io
+      repository: bitnamilegacy/nginx
+      tag: 1.29.0-debian-12-r6
+    service:
+      nodePorts:
+        http: 31100
+        https: 31101
+      ports:
+        http: 80
+        https: 443
+      type: NodePort
